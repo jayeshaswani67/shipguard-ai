@@ -12,7 +12,6 @@ import {
   LoaderCircle,
   RefreshCw,
   ScanLine,
-  ShieldAlert,
   ShieldCheck,
   XCircle,
   ArrowRight,
@@ -28,8 +27,7 @@ import {
   PieChart,
   Pie,
   Cell,
-  BarChart,
-  Bar,
+
 } from "recharts";
 import { getRepositories, getScans } from "../services/api";
 

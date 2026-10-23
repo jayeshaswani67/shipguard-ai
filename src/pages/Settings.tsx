@@ -9,7 +9,6 @@ import {
   Eye,
   EyeOff,
   Fingerprint,
-  GitBranch,
   LoaderCircle,
   LockKeyhole,
   LogOut,

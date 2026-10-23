@@ -1,5 +1,6 @@
 
-import { FormEvent, useState } from "react";
+import { useState } from "react";
+import type { FormEvent } from "react";
 import axios from "axios";
 import {
   AlertTriangle,
@@ -8,7 +9,6 @@ import {
   LoaderCircle,
   Search,
   ShieldCheck,
-  ShieldAlert,
   XCircle,
 } from "lucide-react";
 import { scanGitHubRepository } from "../services/api";
